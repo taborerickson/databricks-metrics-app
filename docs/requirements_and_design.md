@@ -159,7 +159,7 @@ Every account has a row for every month, including months with zero ARR.
 | `contraction_arr` | DECIMAL(18,2) | Contraction movement, stored as positive |
 | `churn_arr` | DECIMAL(18,2) | Churn movement, stored as positive |
 | `closing_arr` | DECIMAL(18,2) | ARR at month end |
-| `movement_type` | STRING | One type from section 4.2 |
+| `movement_type` | STRING | One type from the Movement Classification table |
 | `arr_12m_ago` | DECIMAL(18,2) | ARR 12 months earlier. Null for the first 12 months |
 | `retained_arr_12m` | DECIMAL(18,2) | Smaller of `closing_arr` and `arr_12m_ago`. Null for the first 12 months |
 | `trial_arr` | DECIMAL(18,2) | Trial ARR, for information only. Not included in `closing_arr` |
